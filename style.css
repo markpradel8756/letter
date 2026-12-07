@@ -61,6 +61,12 @@ html {
   -webkit-text-size-adjust: 100%;
 }
 
+html,
+.opening { scrollbar-width: none; }
+
+html::-webkit-scrollbar,
+.opening::-webkit-scrollbar { display: none; }
+
 body {
   margin: 0;
   min-height: 100vh;
@@ -1306,6 +1312,15 @@ body.is-sealed .progress { opacity: 0; }
   letter-spacing: .12em;
   color: var(--brown);
 }
+
+.site-footer__github {
+  display: inline-grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  margin-top: .5rem;
+}
+.site-footer__github:hover { color: var(--wax); }
 
 
 /* ---------- 13. Floating controls & chapter dots ---------- */
